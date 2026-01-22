@@ -1,0 +1,41 @@
+# Fichiers de système d'exploitation
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# PHP
+*.php~
+.php_cs.cache
+
+# Logs
+*.log
+logs/
+
+# Dépendances (si composer est utilisé)
+vendor/
+composer.lock
+
+# Fichiers temporaires
+tmp/
+temp/
+
+# Fichiers de cache
+.cache/
+
+# Données sensibles
+.env
+.env.local
+config-local.php
